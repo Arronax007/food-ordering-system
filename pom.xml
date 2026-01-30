@@ -12,6 +12,9 @@
 	<artifactId>food-ordering-system</artifactId>
 	<version>1.0.0-SNAPSHOT</version>
 	<packaging>pom</packaging>
+	<modules>
+		<module>order-service</module>
+	</modules>
 	<name>food-ordering-system</name>
 	<description>Food ordering system</description>
 	<url/>
