@@ -12,6 +12,11 @@
     <groupId>com.foodsystem.ordering</groupId>
     <artifactId>order-domain</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>order-domain-core</module>
+        <module>order-application-service</module>
+    </modules>
 
     <properties>
     </properties>
