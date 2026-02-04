@@ -16,4 +16,11 @@
     <properties>
     </properties>
 
+    <dependencies>
+      <dependency>
+            <groupId>com.foodsystem.ordering</groupId>
+            <artifactId>order-application-service</artifactId>
+      </dependency>
+    </dependencies>
+
 </project>

@@ -16,4 +16,27 @@
     <properties>
     </properties>
 
+    <dependencies>
+      <dependency>
+            <groupId>com.foodsystem.ordering</groupId>
+            <artifactId>order-domain-core</artifactId>
+      </dependency>
+      <dependency>
+            <groupId>com.foodsystem.ordering</groupId>
+            <artifactId>order-application-service</artifactId>
+      </dependency>
+      <dependency>
+            <groupId>com.foodsystem.ordering</groupId>
+            <artifactId>order-application</artifactId>
+      </dependency>
+      <dependency>
+            <groupId>com.foodsystem.ordering</groupId>
+            <artifactId>order-dataaccess</artifactId>
+      </dependency>
+      <dependency>
+            <groupId>com.foodsystem.ordering</groupId>
+            <artifactId>order-messaging</artifactId>
+      </dependency>
+    </dependencies>
+
 </project>
